@@ -35,4 +35,6 @@ npm run build    # outputs dist/
 `.github/workflows/deploy.yml` builds and publishes to GitHub Pages on every push to `main`.
 One-time setup: **Settings → Pages → Build and deployment → Source: GitHub Actions**.
 
-Site URL: `https://<your-github-username>.github.io/wellbeing-dashboard/`
+Site URL: `https://<your-github-username>.github.io/<repo-name>/`. Paths are relative, so any repo name or custom domain works.
+
+**Getting a 404?** Check Settings → Pages → Source is **GitHub Actions**, not "Deploy from a branch". Deploying from a branch publishes the raw source, which the browser cannot run.
